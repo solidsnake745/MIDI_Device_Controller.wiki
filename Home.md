@@ -1,0 +1,3 @@
+Welcome to the MIDI_Device_Controller wiki!
+
+Nothing exists here yet...
